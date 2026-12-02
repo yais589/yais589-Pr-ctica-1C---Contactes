@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "accio": "Obrir l'app amb connexió",
+    "esperat": "10 contactes",
+    "obtingut": "10 contactes amb el títol «Els meus contactes»",
+    "ok": true
+  },
+  {
+    "id": "n",
+    "accio": "Notificació en carregar",
+    "esperat": "present",
+    "obtingut": "notificació present",
+    "ok": true
+  },
+  {
+    "id": 2,
+    "accio": "Premer Actualitza",
+    "esperat": "contactes",
+    "obtingut": "9 contactes visibles, sense error",
+    "ok": true
+  },
+  {
+    "id": 5,
+    "accio": "Marcar un favorit",
+    "esperat": "marcada",
+    "obtingut": "la casella queda marcada",
+    "ok": true
+  },
+  {
+    "id": 6,
+    "accio": "Premer una fila",
+    "esperat": "fitxa",
+    "obtingut": "fitxa de Ervin Howell, Victor Plains, 90566-7771 Wisokyburgh",
+    "ok": true
+  },
+  {
+    "id": "f",
+    "accio": "Favorit a la fitxa",
+    "esperat": "marcat",
+    "obtingut": "marcat",
+    "ok": true
+  },
+  {
+    "id": 13,
+    "accio": "Triar una foto de la galeria",
+    "esperat": "foto",
+    "obtingut": "la foto es mostra a la fitxa (captura 05)",
+    "ok": true
+  },
+  {
+    "id": 7,
+    "accio": "Tornar enrere",
+    "esperat": "marcat",
+    "obtingut": "la llista torna amb el favorit marcat",
+    "ok": true
+  },
+  {
+    "id": 8,
+    "accio": "Premer Trucar",
+    "esperat": "marcador",
+    "obtingut": "Window{7e4ffe7 u0 com.google.android.dialer/com.android.dialer.main.impl.MainActivity}",
+    "ok": true
+  },
+  {
+    "id": 9,
+    "accio": "Premer Correu",
+    "esperat": "correu",
+    "obtingut": "Window{2410fce u0 com.google.android.gm/com.google.android.apps.gmail.libraries.welcometou",
+    "ok": true
+  },
+  {
+    "id": 10,
+    "accio": "Premer Mapa",
+    "esperat": "mapa",
+    "obtingut": "null\r\n  mFocusedApp=ActivityRecord{115718682 u0 com.google.android.apps.maps/com.google.an",
+    "ok": true
+  },
+  {
+    "id": 11,
+    "accio": "Premer Web",
+    "esperat": "navegador",
+    "obtingut": "Window{33c6c98 u0 com.android.chrome/org.chromium.chrome.browser.firstrun.FirstRunActivity",
+    "ok": true
+  },
+  {
+    "id": 12,
+    "accio": "Premer Alarma",
+    "esperat": "alarmes",
+    "obtingut": "Window{1c99298 u0 com.google.android.deskclock/com.android.deskclock.DeskClock}\r\n  mFocuse",
+    "ok": true
+  },
+  {
+    "id": 14,
+    "accio": "Sense xarxa i Actualitza",
+    "esperat": "dades locals",
+    "obtingut": "8 contactes i avís «Sense connexió: es mostren les dades locals»",
+    "ok": true
+  },
+  {
+    "id": 3,
+    "accio": "Cercar «Barcelona» amb dades locals",
+    "esperat": "3 contactes",
+    "obtingut": "3 contactes: Marta Ferrer, Anna Sala, Clara Vidal",
+    "ok": true
+  },
+  {
+    "id": 4,
+    "accio": "Cercar una lletra que no hi és",
+    "esperat": "Cap contacte coincideix amb la cerca",
+    "obtingut": "Cap contacte coincideix amb la cerca",
+    "ok": true
+  },
+  {
+    "id": "idioma es-ES",
+    "accio": "App en es-ES",
+    "esperat": "Mis contactos",
+    "obtingut": "títol: Mis contactos",
+    "ok": true
+  },
+  {
+    "id": "idioma en-US",
+    "accio": "App en en-US",
+    "esperat": "My contacts",
+    "obtingut": "títol: My contacts",
+    "ok": true
+  },
+  {
+    "id": "tema",
+    "accio": "Tema fosc del sistema",
+    "esperat": "fosc",
+    "obtingut": "captures 16 (llista) i 17 (fitxa) en mode fosc",
+    "ok": true
+  },
+  {
+    "id": 15,
+    "accio": "Denegar el permís de notificacions",
+    "esperat": "segueix",
+    "obtingut": "9 contactes i l'app segueix funcionant",
+    "ok": true
+  }
+]
